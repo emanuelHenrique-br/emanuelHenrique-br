@@ -1,43 +1,27 @@
-<div align="center">
+# Olá, eu sou o Emanuel Henrique
 
-# 👨‍💻 Emanuel
+Estudante de **Ciência da Computação na UTFPR**, com foco em desenvolvimento frontend e interesse em integrar interfaces, APIs e dados. Este perfil reúne projetos acadêmicos e estudos práticos; cada repositório explica sua proposta e como executar.
 
-### 🎓 Ciência da Computação @ UTFPR
+## Projetos em destaque
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Front-end+Developer;Estudante+UTFPR;Java+%7C+C%2B%2B+%7C+Web" alt="Typing SVG" /></a>
+| Projeto | O que você encontra | Tecnologias |
+| --- | --- | --- |
+| [Doceria Divina](https://github.com/emanuelHenrique-br/LojaDocesFullStack) | Loja com catálogo, carrinho, API de pedidos e banco relacional. README com capturas e execução local. | HTML, CSS, JavaScript, ASP.NET Core, PostgreSQL, Docker |
+| [Aprendizagem de máquina](https://github.com/emanuelHenrique-br/aprendizagem-de-maquina) | Dois estudos de regressão, com avaliação, resultados e botões para executar no Colab. | Python, pandas, scikit-learn, Jupyter |
+| [Consulta de produtos](https://github.com/emanuelHenrique-br/desafioProdutos) | Aplicação de terminal com MySQL, configuração por ambiente e testes unitários/de integração. | Node.js, MySQL, Docker |
+| [Two Sum com TDD](https://github.com/emanuelHenrique-br/Two-Sum) | Etapas Red, Green e Refactor, com verificação dos casos de teste. | C, GCC/Clang, TDD |
+| [Fundamentos de computação](https://github.com/emanuelHenrique-br/projetos) | Listas encadeadas, árvores de busca, estoque em Java e simulação com algoritmos de busca. | C, Java, Python |
 
-<br/>
+## Tecnologias presentes nos projetos
 
-<p align="center">
-  <em>"Transformando café em código e ideias em interfaces."</em>
-</p>
+- **Interface:** HTML, CSS e JavaScript.
+- **Backend e dados:** C#/ASP.NET Core, Node.js, PostgreSQL e MySQL.
+- **Fundamentos:** C, Java, estruturas de dados e algoritmos.
+- **Análise e modelos:** Python, pandas, Matplotlib e scikit-learn.
+- **Ferramentas:** Git, Docker, Jupyter e Google Colab.
 
----
+## Como explorar
 
-### 🚀 Sobre Mim
+Comece pelo README de um projeto: ali estão o objetivo, as tecnologias, os comandos de execução e os limites do exercício. Para experimentar sem preparar ambiente local, o repositório de aprendizagem de máquina tem links diretos para o Google Colab.
 
-</div>
-
-Sou o **Emanuel**, tenho **22 anos** e estou na reta final da graduação (**8º período**) de **Ciência da Computação** na **UTFPR**.
-
-Meu foco principal é o **Desenvolvimento Front-end**, onde gosto de unir design e lógica para criar experiências fluidas. Além da web, tenho uma base sólida em linguagens de baixo e alto nível adquirida na universidade.
-
-* 🔭 **Atualmente estudando:** Arquitetura de Software e Frameworks Modernos.
-* 💻 **Áreas de interesse:** Web Design, Estrutura de Dados.
-* ⚡ **Curiosidade:** Adoro entender como as coisas funcionam "debaixo do capô" com C++.
-
----
-
-<div align="center">
-
-### 🛠️ Tech Stack & Ferramentas
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
+Os trabalhos acadêmicos não são apresentados como sistemas de produção. Prefiro mostrar o que foi implementado, o que foi verificado e o que ainda pode evoluir.
