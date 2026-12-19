@@ -17,6 +17,8 @@ Aqui você encontra aplicações web, um sistema cliente/servidor em Java e estu
 
 Comece pela **Doceria Divina** para conhecer meu trabalho com interfaces e integração web, pelo **Reserva de Salas** para explorar arquitetura e comunicação cliente/servidor, ou pelos **notebooks** para ver avaliação de modelos e interpretação de resultados.
 
+**[Experimentar a Doceria Divina no navegador](https://doceria-divina-emanuel.vercel.app)** — demonstração do catálogo e da sacola, sem envio de pedidos.
+
 ## Tecnologias presentes nos projetos
 
 - **Interface:** HTML, CSS e JavaScript.
