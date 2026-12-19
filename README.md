@@ -1,24 +1,29 @@
 # Olá, eu sou o Emanuel Henrique
 
-Estudante de **Ciência da Computação na UTFPR**, com foco em desenvolvimento frontend e interesse em integrar interfaces, APIs e dados. Este perfil reúne projetos acadêmicos e estudos práticos; cada repositório explica sua proposta e como executar.
+Formado em **Ciência da Computação pela UTFPR**, com foco em **desenvolvimento frontend** e integração de interfaces com APIs e bancos de dados.
+
+Aqui você encontra aplicações web, um sistema cliente/servidor em Java e estudos de dados e algoritmos. Os projetos incluem instruções de execução, verificações documentadas e os limites de cada implementação.
 
 ## Projetos em destaque
 
 | Projeto | O que você encontra | Tecnologias |
 | --- | --- | --- |
 | [Doceria Divina](https://github.com/emanuelHenrique-br/LojaDocesFullStack) | Loja com catálogo, carrinho, API de pedidos e banco relacional. README com capturas e execução local. | HTML, CSS, JavaScript, ASP.NET Core, PostgreSQL, Docker |
+| [Reserva de Salas](https://github.com/emanuelHenrique-br/reserva-salas) | Cliente e servidor TCP/JSON, interfaces Swing, permissões, prevenção de conflitos e testes automatizados com CI. | Java, Swing, SQLite, Maven, JUnit |
 | [Aprendizagem de máquina](https://github.com/emanuelHenrique-br/aprendizagem-de-maquina) | Dois estudos de regressão, com avaliação, resultados e botões para executar no Colab. | Python, pandas, scikit-learn, Jupyter |
 | [Consulta de produtos](https://github.com/emanuelHenrique-br/desafioProdutos) | Aplicação de terminal com MySQL, configuração por ambiente e testes unitários/de integração. | Node.js, MySQL, Docker |
 | [Two Sum com TDD](https://github.com/emanuelHenrique-br/Two-Sum) | Etapas Red, Green e Refactor, com verificação dos casos de teste. | C, GCC/Clang, TDD |
 | [Fundamentos de computação](https://github.com/emanuelHenrique-br/projetos) | Listas encadeadas, árvores de busca, estoque em Java e simulação com algoritmos de busca. | C, Java, Python |
 
+Comece pela **Doceria Divina** para conhecer meu trabalho com interfaces e integração web, pelo **Reserva de Salas** para explorar arquitetura e comunicação cliente/servidor, ou pelos **notebooks** para ver avaliação de modelos e interpretação de resultados.
+
 ## Tecnologias presentes nos projetos
 
 - **Interface:** HTML, CSS e JavaScript.
-- **Backend e dados:** C#/ASP.NET Core, Node.js, PostgreSQL e MySQL.
+- **Backend e dados:** C#/ASP.NET Core, Node.js, Java, PostgreSQL, MySQL e SQLite.
 - **Fundamentos:** C, Java, estruturas de dados e algoritmos.
 - **Análise e modelos:** Python, pandas, Matplotlib e scikit-learn.
-- **Ferramentas:** Git, Docker, Jupyter e Google Colab.
+- **Ferramentas:** Git, Docker, Maven, JUnit, Playwright, GitHub Actions, Jupyter e Google Colab.
 
 ## Como explorar
 
