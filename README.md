@@ -2,6 +2,8 @@
 
 Formado em **Ciência da Computação pela UTFPR**, com foco em **desenvolvimento frontend** e integração de interfaces com APIs e bancos de dados.
 
+**[LinkedIn e contato profissional](https://www.linkedin.com/in/emanuel-henrique-de-macedo-3b5881425/)** · **[Demonstração da Doceria Divina](https://doceria-divina-emanuel.vercel.app)**
+
 Aqui você encontra aplicações web, um sistema cliente/servidor em Java e estudos de dados e algoritmos. Os projetos incluem instruções de execução, verificações documentadas e os limites de cada implementação.
 
 ## Projetos em destaque
