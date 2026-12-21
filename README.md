@@ -2,7 +2,7 @@
 
 Formado em **Ciência da Computação pela UTFPR**, com foco em **desenvolvimento frontend** e integração de interfaces com APIs e bancos de dados.
 
-**[LinkedIn e contato profissional](https://www.linkedin.com/in/emanuel-henrique-de-macedo-3b5881425/)** · **[Demonstração da Doceria Divina](https://doceria-divina-emanuel.vercel.app)** · **[AgroDash BR — painel de câmbio e indicadores](https://agrodash-br.vercel.app)**
+**[LinkedIn e contato profissional](https://www.linkedin.com/in/emanuel-henrique-de-macedo-3b5881425/)** · **[Demonstração da Doceria Divina](https://doceria-divina-emanuel.vercel.app)** · **[AgroDash BR — painel de câmbio e indicadores](https://agrodash-br.vercel.app)** · **[Anatomia do Sabor — experiência interativa](https://anatomia-do-sabor.vercel.app)**
 
 Aqui você encontra aplicações web, um sistema cliente/servidor em Java e estudos de dados e algoritmos. Os projetos incluem instruções de execução, verificações documentadas e os limites de cada implementação.
 
@@ -11,6 +11,7 @@ Aqui você encontra aplicações web, um sistema cliente/servidor em Java e estu
 | Projeto | O que você encontra | Tecnologias |
 | --- | --- | --- |
 | [Doceria Divina](https://github.com/emanuelHenrique-br/LojaDocesFullStack) | Loja com catálogo, carrinho, API de pedidos e banco relacional. README com capturas e execução local. | HTML, CSS, JavaScript, ASP.NET Core, PostgreSQL, Docker |
+| [Anatomia do Sabor](https://github.com/emanuelHenrique-br/anatomia-do-sabor) | Hambúrguer em nove camadas controlado pela rolagem, profundidade pelo mouse, legendas responsivas e testes de navegador. [Demo online](https://anatomia-do-sabor.vercel.app). | React, TypeScript, Vite, Tailwind CSS, Framer Motion, Playwright |
 | [Reserva de Salas](https://github.com/emanuelHenrique-br/reserva-salas) | Cliente e servidor TCP/JSON, interfaces Swing, permissões, prevenção de conflitos e testes automatizados com CI. | Java, Swing, SQLite, Maven, JUnit |
 | [Aprendizagem de máquina](https://github.com/emanuelHenrique-br/aprendizagem-de-maquina) | Dois estudos de regressão, com avaliação, resultados e botões para executar no Colab. | Python, pandas, scikit-learn, Jupyter |
 | [Consulta de produtos](https://github.com/emanuelHenrique-br/desafioProdutos) | Aplicação de terminal com MySQL, configuração por ambiente e testes unitários/de integração. | Node.js, MySQL, Docker |
@@ -23,7 +24,7 @@ Comece pela **Doceria Divina** para conhecer meu trabalho com interfaces e integ
 
 ## Tecnologias presentes nos projetos
 
-- **Interface:** HTML, CSS e JavaScript.
+- **Interface:** HTML, CSS, JavaScript, React, TypeScript e Tailwind CSS.
 - **Backend e dados:** C#/ASP.NET Core, Node.js, Java, PostgreSQL, MySQL e SQLite.
 - **Fundamentos:** C, Java, estruturas de dados e algoritmos.
 - **Análise e modelos:** Python, pandas, Matplotlib e scikit-learn.
