@@ -118,6 +118,8 @@ readme = f'''<!-- Conteúdo em texto para leitura adaptável; identidade visual 
 
 ## Sobre
 
+**Desenvolvo interfaces web que conectam experiência visual, APIs e dados.**
+
 Olá, eu sou o **Emanuel**. Formado em **Ciência da Computação pela UTFPR**, desenvolvo interfaces web e integro APIs e bancos de dados. Compartilho aplicações, estudos e projetos com testes e documentação.
 
 ## O que eu faço
@@ -135,15 +137,21 @@ Olá, eu sou o **Emanuel**. Formado em **Ciência da Computação pela UTFPR**, 
 
 Loja com catálogo, carrinho e API de pedidos. Backend em ASP.NET Core e PostgreSQL.
 
+**Decisão técnica:** os preços dos pedidos são calculados no servidor a partir dos produtos cadastrados.
+
 **JavaScript · ASP.NET Core · PostgreSQL · Docker**
 
 [Ver projeto](https://doceria-divina-emanuel.vercel.app) · [Código e documentação](https://github.com/emanuelHenrique-br/LojaDocesFullStack)
 
 ### Anatomia do Sabor
 
-<a href="https://anatomia-do-sabor.vercel.app"><img src="https://raw.githubusercontent.com/emanuelHenrique-br/anatomia-do-sabor/main/docs/exploded.png" width="100%" alt="Hambúrguer em camadas com legendas na experiência Anatomia do Sabor" /></a>
+<a href="https://anatomia-do-sabor.vercel.app"><img src="assets/anatomia-demo.gif" width="100%" alt="Demonstração animada: hambúrguer se desmontando e remontando pela rolagem" /></a>
 
 Experiência de um hambúrguer em nove camadas, com animações controladas pela rolagem e pelo mouse. Layout responsivo e testes de navegador.
+
+**Decisão técnica:** o progresso da rolagem controla as camadas, com resposta própria para cada ingrediente.
+
+[Ver imagem estática](https://github.com/emanuelHenrique-br/anatomia-do-sabor/blob/main/docs/exploded.png) · [Assistir ao vídeo com controles](https://github.com/emanuelHenrique-br/anatomia-do-sabor/blob/main/docs/demo.webm)
 
 **React · TypeScript · Framer Motion · Playwright**
 
@@ -155,6 +163,8 @@ Experiência de um hambúrguer em nove camadas, com animações controladas pela
 
 Painel de câmbio e indicadores com fontes identificadas, gráficos, alertas e calculadora de cenários.
 
+**Decisão técnica:** uma falha de consulta preserva a última cotação válida, sua referência e um aviso de falha.
+
 [Ver projeto](https://agrodash-br.vercel.app) · [Código e documentação](https://github.com/emanuelHenrique-br/agrodash-br)
 
 ### Reserva de Salas
@@ -162,6 +172,8 @@ Painel de câmbio e indicadores com fontes identificadas, gráficos, alertas e c
 <a href="https://github.com/emanuelHenrique-br/reserva-salas"><img src="https://raw.githubusercontent.com/emanuelHenrique-br/reserva-salas/main/docs/imagens/cliente.png" width="100%" alt="Interface do cliente Reserva de Salas, com consulta de salas e agenda" /></a>
 
 Cliente e servidor com comunicação TCP/JSON, interfaces Swing, permissões e prevenção de conflitos de reserva. Testes automatizados com integração contínua.
+
+**Decisão técnica:** permissões e prevenção de conflitos são aplicadas no servidor.
 
 **Java · Swing · SQLite · Maven · JUnit**
 
