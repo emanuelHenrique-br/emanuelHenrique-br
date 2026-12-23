@@ -146,13 +146,13 @@ Loja com catálogo, carrinho e API de pedidos. Backend em ASP.NET Core e Postgre
 ### Anatomia do Sabor
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/anatomia-demo-mobile.webp" />
-  <img src="assets/anatomia-demo-hq.webp" width="100%" alt="Demonstração animada: hambúrguer se desmontando e remontando pela rolagem" />
+  <source media="(max-width: 600px)" srcset="assets/anatomia-layers-mobile.webp" />
+  <img src="assets/anatomia-layers.webp" width="100%" alt="Demonstração animada: hambúrguer se desmontando e remontando pela rolagem" />
 </picture>
 
 Experiência de um hambúrguer em nove camadas, com animações controladas pela rolagem e pelo mouse. Layout responsivo e testes de navegador.
 
-**Decisão técnica:** as camadas compartilham o progresso da rolagem para manter a ordem dos ingredientes durante a abertura e a montagem.
+**Decisão técnica:** o espaçamento é calibrado pelos contornos visíveis das fotos para separar os ingredientes durante a abertura e a montagem.
 
 [Ver imagem estática](https://github.com/emanuelHenrique-br/anatomia-do-sabor/blob/main/docs/exploded.png) · [Assistir ao vídeo com controles](https://github.com/emanuelHenrique-br/anatomia-do-sabor/blob/main/docs/demo.webm)
 
