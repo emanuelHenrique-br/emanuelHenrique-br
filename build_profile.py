@@ -145,7 +145,7 @@ Loja com catálogo, carrinho e API de pedidos. Backend em ASP.NET Core e Postgre
 
 ### Anatomia do Sabor
 
-<a href="https://anatomia-do-sabor.vercel.app"><img src="assets/anatomia-demo.gif" width="100%" alt="Demonstração animada: hambúrguer se desmontando e remontando pela rolagem" /></a>
+<a href="https://anatomia-do-sabor.vercel.app"><img src="assets/anatomia-demo-hq.webp" width="100%" alt="Demonstração animada: hambúrguer se desmontando e remontando pela rolagem" /></a>
 
 Experiência de um hambúrguer em nove camadas, com animações controladas pela rolagem e pelo mouse. Layout responsivo e testes de navegador.
 
