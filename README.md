@@ -46,7 +46,7 @@ Loja com catálogo, carrinho e API de pedidos. Backend em ASP.NET Core e Postgre
 
 Experiência de um hambúrguer em nove camadas, com animações controladas pela rolagem e pelo mouse. Layout responsivo e testes de navegador.
 
-**Decisão técnica:** o progresso da rolagem controla as camadas, com resposta própria para cada ingrediente.
+**Decisão técnica:** as camadas compartilham o progresso da rolagem para manter a ordem dos ingredientes durante a abertura e a montagem.
 
 [Ver imagem estática](https://github.com/emanuelHenrique-br/anatomia-do-sabor/blob/main/docs/exploded.png) · [Assistir ao vídeo com controles](https://github.com/emanuelHenrique-br/anatomia-do-sabor/blob/main/docs/demo.webm)
 
