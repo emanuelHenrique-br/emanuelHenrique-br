@@ -92,45 +92,90 @@ svg('tecnologias', 1000, 150,
 linkedin = 'https://www.linkedin.com/in/emanuel-henrique-de-macedo-3b5881425/'
 def button(name, label, width):
     svg(name, width, 34, f'<rect x="1" y="1" width="{width-2}" height="32" rx="5" fill="#18366c" stroke="#315bad"/>' + text(14, 22, label, 13, '#f0f6fc', 600))
-button('portfolio-botao', '◈  Portfólio', 113)
+button('portfolio-botao', '◈  Ver projeto', 130)
 button('linkedin-botao', 'in  LinkedIn', 112)
 button('projetos-botao', '⌘  Projetos', 111)
 
-readme = f'''<!-- Elementos visuais em SVG local, compatíveis com o README do GitHub. -->
-<img src="assets/banner.svg" width="100%" alt="Emanuel Henrique — Desenvolvedor frontend. Ciência da Computação pela UTFPR." />
+svg('banner-mobile', 480, 240,
+    '<rect x="1" y="1" width="478" height="238" rx="12" fill="#0d1117" stroke="#30363d"/>'
+    '<ellipse cx="400" cy="60" rx="260" ry="210" fill="url(#glow)"/>'
+    + text(24, 53, 'EH', 32, '#79b8ff', 700)
+    + text(24, 105, 'Emanuel Henrique', 36, '#f0f6fc', 700)
+    + text(24, 148, 'Desenvolvedor frontend', 24, '#79b8ff', 600)
+    + text(24, 198, 'Ciência da Computação · UTFPR · Brasil', 18))
+
+readme = f'''<!-- Conteúdo em texto para leitura adaptável; identidade visual em SVG local. -->
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg" />
+  <img src="assets/banner.svg" width="100%" alt="Emanuel Henrique — Desenvolvedor frontend. Ciência da Computação pela UTFPR." />
+</picture>
 
 <p align="center">
-  <a href="https://doceria-divina-emanuel.vercel.app"><img src="assets/portfolio-botao.svg" alt="Ver demonstração da Doceria Divina" height="34" /></a>
+  <a href="https://doceria-divina-emanuel.vercel.app"><img src="assets/portfolio-botao.svg" alt="Ver projeto: demonstração da Doceria Divina" height="34" /></a>
   <a href="{linkedin}"><img src="assets/linkedin-botao.svg" alt="Contato pelo LinkedIn" height="34" /></a>
   <a href="https://github.com/emanuelHenrique-br?tab=repositories"><img src="assets/projetos-botao.svg" alt="Explorar repositórios" height="34" /></a>
 </p>
 
-<img src="assets/sobre-titulo.svg" width="100%" alt="01 / Sobre" />
-<img src="assets/sobre.svg" width="100%" alt="Formado em Ciência da Computação pela UTFPR. Desenvolvo interfaces web e integro APIs e bancos de dados, com testes e documentação." />
+## Sobre
 
-<img src="assets/atuacao-titulo.svg" width="100%" alt="02 / O que eu faço" />
-<img src="assets/atuacao.svg" width="100%" alt="Sites e interfaces web; aplicações e e-commerce; experiências interativas; sistemas Java e estudos de dados em Python." />
+Olá, eu sou o **Emanuel**. Formado em **Ciência da Computação pela UTFPR**, desenvolvo interfaces web e integro APIs e bancos de dados. Compartilho aplicações, estudos e projetos com testes e documentação.
 
-<img src="assets/projetos-titulo.svg" width="100%" alt="03 / Projetos em destaque" />
+## O que eu faço
 
-<table>
-  <tr>
-'''
-for i, (name, category, title, lines, tags, repo, demo) in enumerate(projects):
-    if i == 2:
-        readme += '  </tr>\n  <tr>\n'
-    link = f'https://github.com/emanuelHenrique-br/{repo}'
-    readme += f'    <td width="50%" valign="top"><a href="{link}"><img src="assets/{name}.svg" width="100%" alt="{escape(title)}: {escape(" ".join(lines))} Tecnologias: {escape(", ".join(tags))}." /></a><br/><a href="{link}">Código e documentação</a>'
-    if demo:
-        readme += f' · <a href="{demo}">Ver demo</a>'
-    readme += '</td>\n'
-readme += f'''  </tr>
-</table>
+- **Sites e interfaces web:** layouts responsivos, navegação clara e atenção aos detalhes.
+- **Aplicações e e-commerce:** catálogo, carrinho e integração com serviços e bancos relacionais.
+- **Experiências interativas:** animações, rolagem e profundidade com React e TypeScript.
+- **Sistemas e dados:** aplicações em Java e estudos de dados e modelos com Python.
 
-**[AgroDash BR — painel de câmbio e indicadores](https://agrodash-br.vercel.app)** · [Consulta de produtos](https://github.com/emanuelHenrique-br/desafioProdutos) · [Two Sum com TDD](https://github.com/emanuelHenrique-br/Two-Sum) · [Fundamentos de computação](https://github.com/emanuelHenrique-br/projetos)
+## Projetos em destaque
 
-<img src="assets/tecnologias-titulo.svg" width="100%" alt="04 / Tecnologias" />
-<img src="assets/tecnologias.svg" width="100%" alt="HTML, CSS, JavaScript, React, TypeScript, Tailwind CSS, ASP.NET Core, Node.js, Java, PostgreSQL, MySQL, Python, Git, Docker, GitHub Actions, Playwright, JUnit e Jupyter." />
+### Doceria Divina
+
+<a href="https://doceria-divina-emanuel.vercel.app"><img src="https://raw.githubusercontent.com/emanuelHenrique-br/LojaDocesFullStack/main/docs/preview-desktop.png" width="100%" alt="Catálogo da Doceria Divina, com produtos e filtros" /></a>
+
+Loja com catálogo, carrinho e API de pedidos. Backend em ASP.NET Core e PostgreSQL.
+
+**JavaScript · ASP.NET Core · PostgreSQL · Docker**
+
+[Ver projeto](https://doceria-divina-emanuel.vercel.app) · [Código e documentação](https://github.com/emanuelHenrique-br/LojaDocesFullStack)
+
+### Anatomia do Sabor
+
+<a href="https://anatomia-do-sabor.vercel.app"><img src="https://raw.githubusercontent.com/emanuelHenrique-br/anatomia-do-sabor/main/docs/exploded.png" width="100%" alt="Hambúrguer em camadas com legendas na experiência Anatomia do Sabor" /></a>
+
+Experiência de um hambúrguer em nove camadas, com animações controladas pela rolagem e pelo mouse. Layout responsivo e testes de navegador.
+
+**React · TypeScript · Framer Motion · Playwright**
+
+[Ver projeto](https://anatomia-do-sabor.vercel.app) · [Código e documentação](https://github.com/emanuelHenrique-br/anatomia-do-sabor)
+
+### AgroDash BR
+
+<a href="https://agrodash-br.vercel.app"><img src="https://raw.githubusercontent.com/emanuelHenrique-br/agrodash-br/main/docs/desktop.png" width="100%" alt="AgroDash BR com indicadores de câmbio, juros e gráficos" /></a>
+
+Painel de câmbio e indicadores com fontes identificadas, gráficos, alertas e calculadora de cenários.
+
+[Ver projeto](https://agrodash-br.vercel.app) · [Código e documentação](https://github.com/emanuelHenrique-br/agrodash-br)
+
+### Reserva de Salas
+
+<a href="https://github.com/emanuelHenrique-br/reserva-salas"><img src="https://raw.githubusercontent.com/emanuelHenrique-br/reserva-salas/main/docs/imagens/cliente.png" width="100%" alt="Interface do cliente Reserva de Salas, com consulta de salas e agenda" /></a>
+
+Cliente e servidor com comunicação TCP/JSON, interfaces Swing, permissões e prevenção de conflitos de reserva. Testes automatizados com integração contínua.
+
+**Java · Swing · SQLite · Maven · JUnit**
+
+[Código e documentação](https://github.com/emanuelHenrique-br/reserva-salas)
+
+## Tecnologias
+
+- **Interface:** HTML, CSS, JavaScript, React, TypeScript e Tailwind CSS.
+- **Backend e dados:** ASP.NET Core, Node.js, Java, PostgreSQL, MySQL e Python.
+- **Ferramentas:** Git, Docker, GitHub Actions, Playwright, JUnit e Jupyter.
+
+## Outros estudos
+
+[Aprendizagem de máquina](https://github.com/emanuelHenrique-br/aprendizagem-de-maquina) · [Consulta de produtos](https://github.com/emanuelHenrique-br/desafioProdutos) · [Two Sum com TDD](https://github.com/emanuelHenrique-br/Two-Sum) · [Fundamentos de computação](https://github.com/emanuelHenrique-br/projetos)
 
 Os repositórios incluem instruções de execução e os limites de cada implementação. A demo da Doceria Divina permite explorar catálogo e sacola, sem envio de pedidos.
 
@@ -138,11 +183,12 @@ Os repositórios incluem instruções de execução e os limites de cada impleme
 '''
 (ROOT / 'README.md').write_text(readme, encoding='utf-8')
 for source in re.findall(r'src="([^"]+)"', readme):
-    assert (ROOT / source).is_file(), source
+    assert source.startswith('https://') or (ROOT / source).is_file(), source
 
 # Prévia local; o GitHub aplica sua própria tipografia e espaçamento ao HTML.
-body = re.sub(r'<!--.*?-->', '', readme, flags=re.S)
+import markdown
+body = markdown.markdown(readme, extensions=['extra'])
 body = re.sub(r'\*\*\[([^]]+)\]\(([^)]+)\)\*\*', r'<a href="\2">\1</a>', body)
 body = re.sub(r'\[([^]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', body)
-(ROOT / 'preview.html').write_text('''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prévia · Emanuel Henrique</title><style>body{margin:0;background:#0d1117;color:#c9d1d9;font:14px/1.6 "Segoe UI",sans-serif}main{max-width:1000px;margin:36px auto;padding:28px;border:1px solid #30363d;border-radius:6px}img{max-width:100%;height:auto}a{color:#79b8ff}table{width:100%;border-collapse:separate;border-spacing:8px}td{border:1px solid #21262d;border-radius:10px;padding:6px 6px 12px}td>a:not(:first-child){margin-left:10px}p{margin:20px 0}@media(max-width:600px){main{margin:0;padding:12px}table{border-spacing:3px}td{padding:3px;font-size:11px}}</style><main>''' + body + '</main></html>', encoding='utf-8')
+(ROOT / 'preview.html').write_text('''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prévia · Emanuel Henrique</title><style>body{margin:0;background:#0d1117;color:#c9d1d9;font:16px/1.6 "Segoe UI",sans-serif}main{max-width:1000px;margin:36px auto;padding:28px;border:1px solid #30363d;border-radius:6px}img{max-width:100%;height:auto}a{color:#79b8ff}table{width:100%;border-collapse:separate;border-spacing:8px}td{border:1px solid #21262d;border-radius:10px;padding:6px 6px 12px}td>a:not(:first-child){margin-left:10px}p{margin:20px 0}@media(max-width:600px){main{margin:0;padding:12px}table{border-spacing:3px}td{padding:3px;font-size:11px}}</style><main>''' + body + '</main></html>', encoding='utf-8')
 print(f'Gerados {len(list(ASSETS.glob("*.svg")))} SVGs, README.md e preview.html.')
