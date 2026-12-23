@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="34" viewBox="0 0 111 34" role="img" aria-labelledby="title">
+<title id="title">projetos botao</title>
+<defs><radialGradient id="glow"><stop stop-color="#245ce4" stop-opacity=".38"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient><linearGradient id="blue"><stop stop-color="#78baff"/><stop offset="1" stop-color="#3764ed"/></linearGradient></defs>
+<g font-family="Segoe UI, Arial, sans-serif"><rect x="1" y="1" width="109" height="32" rx="5" fill="#18366c" stroke="#315bad"/><text x="14" y="22" fill="#f0f6fc" font-size="13" font-weight="600">⌘  Projetos</text></g></svg>
